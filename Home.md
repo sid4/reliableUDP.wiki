@@ -11,3 +11,5 @@ Following is implemented in this multi-threaded application:
 * Congestion Control
 
 * Loss and delay simulation with option to have variable packet loss rate and latency
+
+[Implementation Details](https://github.com/sid4/reliableUDP/wiki/Implementation-Details)
